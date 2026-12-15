@@ -6,7 +6,7 @@ const priceTrackerData = [
     "current_price": "$37,200*",
     "status": "xpath_error",
     "error_message": "Price XPath could not be resolved or recovered.",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -2472,7 +2472,7 @@ const priceTrackerData = [
     "current_price": "798",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -3138,7 +3138,7 @@ const priceTrackerData = [
     "current_price": "748",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -3586,10 +3586,10 @@ const priceTrackerData = [
     "url": "https://www.hy-vee.com/aisles-online/p/1415790/Fairlife-Fat-Free-UltraFiltered-Milk",
     "name": "Fairlife Fat Free Ultra-Filtered Milk, Lactose Free, 52 fl oz",
     "domain": "hy-vee.com",
-    "current_price": "$5.32",
+    "current_price": "$4.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -5525,6 +5525,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 5.32,
         "raw_price": "$5.32"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 4.99,
+        "raw_price": "$4.99"
       }
     ]
   },
@@ -5532,10 +5537,10 @@ const priceTrackerData = [
     "url": "https://www.hy-vee.com/aisles-online/p/1882763/Dole-Fresh-Romaine-Hearts",
     "name": "Dole Fresh Romaine Hearts",
     "domain": "hy-vee.com",
-    "current_price": "$3.99",
+    "current_price": "$4.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -7476,6 +7481,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 4.99,
+        "raw_price": "$4.99"
       }
     ]
   },
@@ -7486,7 +7496,7 @@ const priceTrackerData = [
     "current_price": "$6.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -9425,6 +9435,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-13",
+        "price": 6.99,
+        "raw_price": "$6.99"
+      },
+      {
+        "date": "2026-12-15",
         "price": 6.99,
         "raw_price": "$6.99"
       }
@@ -9437,7 +9452,7 @@ const priceTrackerData = [
     "current_price": "$5.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -11371,6 +11386,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-13",
+        "price": 5.97,
+        "raw_price": "$5.97"
+      },
+      {
+        "date": "2026-12-15",
         "price": 5.97,
         "raw_price": "$5.97"
       }
@@ -11383,7 +11403,7 @@ const priceTrackerData = [
     "current_price": "$1.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -13322,6 +13342,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-13",
+        "price": 1.97,
+        "raw_price": "$1.97"
+      },
+      {
+        "date": "2026-12-15",
         "price": 1.97,
         "raw_price": "$1.97"
       }
@@ -13334,7 +13359,7 @@ const priceTrackerData = [
     "current_price": "$2.78",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -15273,6 +15298,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-13",
+        "price": 2.78,
+        "raw_price": "$2.78"
+      },
+      {
+        "date": "2026-12-15",
         "price": 2.78,
         "raw_price": "$2.78"
       }
@@ -15285,7 +15315,7 @@ const priceTrackerData = [
     "current_price": "$2.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -17224,6 +17254,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-13",
+        "price": 2.97,
+        "raw_price": "$2.97"
+      },
+      {
+        "date": "2026-12-15",
         "price": 2.97,
         "raw_price": "$2.97"
       }
@@ -17236,7 +17271,7 @@ const priceTrackerData = [
     "current_price": "$3.18",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -19172,6 +19207,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 3.18,
         "raw_price": "$3.18"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 3.18,
+        "raw_price": "$3.18"
       }
     ]
   },
@@ -19179,10 +19219,10 @@ const priceTrackerData = [
     "url": "https://www.hy-vee.com/aisles-online/p/31823/Certified-Ground-Round-90-Lean-10-Fat",
     "name": "Certified Ground Round 90% Lean 10% Fat",
     "domain": "hy-vee.com",
-    "current_price": "$7.99",
+    "current_price": "$8.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -21118,6 +21158,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 7.99,
         "raw_price": "$7.99"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 8.99,
+        "raw_price": "$8.99"
       }
     ]
   },
@@ -21128,7 +21173,7 @@ const priceTrackerData = [
     "current_price": "$4.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -23032,6 +23077,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-13",
+        "price": 4.97,
+        "raw_price": "$4.97"
+      },
+      {
+        "date": "2026-12-15",
         "price": 4.97,
         "raw_price": "$4.97"
       }
@@ -23044,7 +23094,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -24980,6 +25030,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -24987,10 +25042,10 @@ const priceTrackerData = [
     "url": "https://www.hy-vee.com/aisles-online/p/3594226/Folgers-Coffee-Classic-Roast-Ground-Medium",
     "name": "Folgers Coffee, Classic Roast Ground, Medium",
     "domain": "hy-vee.com",
-    "current_price": "$12.99",
+    "current_price": "$14.96",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-08-26",
@@ -26181,6 +26236,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 12.99,
         "raw_price": "$12.99"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 14.96,
+        "raw_price": "$14.96"
       }
     ]
   },
@@ -26191,7 +26251,7 @@ const priceTrackerData = [
     "current_price": "$3.98",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -28017,6 +28077,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 3.98,
         "raw_price": "$3.98"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 3.98,
+        "raw_price": "$3.98"
       }
     ]
   },
@@ -28027,7 +28092,7 @@ const priceTrackerData = [
     "current_price": "$0.50",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -29848,6 +29913,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 0.5,
         "raw_price": "$0.50"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 0.5,
+        "raw_price": "$0.50"
       }
     ]
   },
@@ -29858,7 +29928,7 @@ const priceTrackerData = [
     "current_price": "$1.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -31799,6 +31869,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 1.99,
         "raw_price": "$1.99"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 1.99,
+        "raw_price": "$1.99"
       }
     ]
   },
@@ -31809,7 +31884,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -33745,6 +33820,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -33755,7 +33835,7 @@ const priceTrackerData = [
     "current_price": "$2.49",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -35696,6 +35776,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 2.49,
         "raw_price": "$2.49"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 2.49,
+        "raw_price": "$2.49"
       }
     ]
   },
@@ -35703,10 +35788,10 @@ const priceTrackerData = [
     "url": "https://www.kwiktrip.com/locator/store?id=1056",
     "name": "KWIK STAR #1056",
     "domain": "kwiktrip.com",
-    "current_price": "2.779",
+    "current_price": "2.729",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -38072,6 +38157,11 @@ const priceTrackerData = [
         "date": "2026-12-13",
         "price": 2.779,
         "raw_price": "2.779"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 2.729,
+        "raw_price": "2.729"
       }
     ]
   },
@@ -38081,8 +38171,8 @@ const priceTrackerData = [
     "domain": "menards.com",
     "current_price": "$4.25",
     "status": "failed",
-    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x640c4fabd87a <unknown>\n#1 0x640c4f2a8f75 <unknown>\n#2 0x640c4f298e3d <unknown>\n#3 0x640c4f298bae <unknown>\n#4 0x640c4f29718c <unknown>\n#5 0x640c4f29770f <unknown>\n#6 0x640c4f2a2d86 <unknown>\n#7 0x640c4f2b3e70 <unknown>\n#8 0x640c4f2b9bab <unknown>\n#9 0x640c4f298027 <unknown>\n#10 0x640c4f297d48 <unknown>\n#11 0x640c4f2b3d33 <unknown>\n#12 0x640c4f32685d <unknown>\n#13 0x640c4f2e1147 <unknown>\n#14 0x640c4f2e045e <unknown>\n#15 0x640c4f2e0f31 <unknown>\n#16 0x640c4fa7f1ac <unknown>\n#17 0x640c4fa7d9eb <unknown>\n#18 0x640c4fa686d8 <unknown>\n#19 0x640c4fa7e61a <unknown>\n#20 0x640c4fa50fb9 <unknown>\n#21 0x640c4faa6ff8 <unknown>\n#22 0x640c4faa7195 <unknown>\n#23 0x640c4fabc142 <unknown>\n#24 0x786d3d4abdeb <unknown>\n#25 0x786d3d53f4dc <unknown>\n",
-    "last_updated": "2026-12-13 23:39",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x5b39d27ee87a <unknown>\n#1 0x5b39d1fd9f75 <unknown>\n#2 0x5b39d1fc9e3d <unknown>\n#3 0x5b39d1fc9bae <unknown>\n#4 0x5b39d1fc818c <unknown>\n#5 0x5b39d1fc870f <unknown>\n#6 0x5b39d1fd3d86 <unknown>\n#7 0x5b39d1fe4e70 <unknown>\n#8 0x5b39d1feabab <unknown>\n#9 0x5b39d1fc9027 <unknown>\n#10 0x5b39d1fc8d48 <unknown>\n#11 0x5b39d1fe4d33 <unknown>\n#12 0x5b39d205785d <unknown>\n#13 0x5b39d2012147 <unknown>\n#14 0x5b39d201145e <unknown>\n#15 0x5b39d2011f31 <unknown>\n#16 0x5b39d27b01ac <unknown>\n#17 0x5b39d27ae9eb <unknown>\n#18 0x5b39d27996d8 <unknown>\n#19 0x5b39d27af61a <unknown>\n#20 0x5b39d2781fb9 <unknown>\n#21 0x5b39d27d7ff8 <unknown>\n#22 0x5b39d27d8195 <unknown>\n#23 0x5b39d27ed142 <unknown>\n#24 0x73b8f1eabdeb <unknown>\n#25 0x73b8f1f3f4dc <unknown>\n",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
@@ -39743,7 +39833,7 @@ const priceTrackerData = [
     "current_price": "Error: Anomaly",
     "status": "anomaly",
     "error_message": "Price increased massively from $540.00 to $42025.00. Likely scraping error.",
-    "last_updated": "2026-12-13 23:39",
+    "last_updated": "2026-12-15 04:37",
     "history": [
       {
         "date": "2025-02-12",
