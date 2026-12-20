@@ -6,7 +6,7 @@ const priceTrackerData = [
     "current_price": "$37,200*",
     "status": "xpath_error",
     "error_message": "Price XPath could not be resolved or recovered.",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -2472,7 +2472,7 @@ const priceTrackerData = [
     "current_price": "798",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -3138,7 +3138,7 @@ const priceTrackerData = [
     "current_price": "748",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -3589,7 +3589,7 @@ const priceTrackerData = [
     "current_price": "$4.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -5553,6 +5553,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 4.99,
+        "raw_price": "$4.99"
+      },
+      {
+        "date": "2026-12-20",
         "price": 4.99,
         "raw_price": "$4.99"
       }
@@ -5565,7 +5570,7 @@ const priceTrackerData = [
     "current_price": "$4.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -7534,6 +7539,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 4.99,
+        "raw_price": "$4.99"
+      },
+      {
+        "date": "2026-12-20",
         "price": 4.99,
         "raw_price": "$4.99"
       }
@@ -7546,7 +7556,7 @@ const priceTrackerData = [
     "current_price": "$6.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -9515,6 +9525,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 6.99,
+        "raw_price": "$6.99"
+      },
+      {
+        "date": "2026-12-20",
         "price": 6.99,
         "raw_price": "$6.99"
       }
@@ -9527,7 +9542,7 @@ const priceTrackerData = [
     "current_price": "$5.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -11491,6 +11506,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 5.97,
+        "raw_price": "$5.97"
+      },
+      {
+        "date": "2026-12-20",
         "price": 5.97,
         "raw_price": "$5.97"
       }
@@ -11503,7 +11523,7 @@ const priceTrackerData = [
     "current_price": "$1.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -13472,6 +13492,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 1.97,
+        "raw_price": "$1.97"
+      },
+      {
+        "date": "2026-12-20",
         "price": 1.97,
         "raw_price": "$1.97"
       }
@@ -13484,7 +13509,7 @@ const priceTrackerData = [
     "current_price": "$2.78",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -15453,6 +15478,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 2.78,
+        "raw_price": "$2.78"
+      },
+      {
+        "date": "2026-12-20",
         "price": 2.78,
         "raw_price": "$2.78"
       }
@@ -15465,7 +15495,7 @@ const priceTrackerData = [
     "current_price": "$2.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -17434,6 +17464,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 2.97,
+        "raw_price": "$2.97"
+      },
+      {
+        "date": "2026-12-20",
         "price": 2.97,
         "raw_price": "$2.97"
       }
@@ -17446,7 +17481,7 @@ const priceTrackerData = [
     "current_price": "$3.18",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -19410,6 +19445,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 3.18,
+        "raw_price": "$3.18"
+      },
+      {
+        "date": "2026-12-20",
         "price": 3.18,
         "raw_price": "$3.18"
       }
@@ -19422,7 +19462,7 @@ const priceTrackerData = [
     "current_price": "$8.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -21386,6 +21426,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 8.99,
+        "raw_price": "$8.99"
+      },
+      {
+        "date": "2026-12-20",
         "price": 8.99,
         "raw_price": "$8.99"
       }
@@ -21398,7 +21443,7 @@ const priceTrackerData = [
     "current_price": "$4.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -23332,6 +23377,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 4.97,
+        "raw_price": "$4.97"
+      },
+      {
+        "date": "2026-12-20",
         "price": 4.97,
         "raw_price": "$4.97"
       }
@@ -23344,7 +23394,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -25308,6 +25358,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-19",
+        "price": 3.99,
+        "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-20",
         "price": 3.99,
         "raw_price": "$3.99"
       }
@@ -25320,7 +25375,7 @@ const priceTrackerData = [
     "current_price": "$14.96",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-08-26",
@@ -26541,6 +26596,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 14.96,
         "raw_price": "$14.96"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 14.96,
+        "raw_price": "$14.96"
       }
     ]
   },
@@ -26551,7 +26611,7 @@ const priceTrackerData = [
     "current_price": "$3.98",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -28407,6 +28467,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 3.98,
         "raw_price": "$3.98"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 3.98,
+        "raw_price": "$3.98"
       }
     ]
   },
@@ -28417,7 +28482,7 @@ const priceTrackerData = [
     "current_price": "$0.50",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -30268,6 +30333,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 0.5,
         "raw_price": "$0.50"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 0.5,
+        "raw_price": "$0.50"
       }
     ]
   },
@@ -30278,7 +30348,7 @@ const priceTrackerData = [
     "current_price": "$1.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -32249,6 +32319,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 1.99,
         "raw_price": "$1.99"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1.99,
+        "raw_price": "$1.99"
       }
     ]
   },
@@ -32259,7 +32334,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -34225,6 +34300,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -34235,7 +34315,7 @@ const priceTrackerData = [
     "current_price": "$1.47",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -36206,6 +36286,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 1.47,
         "raw_price": "$1.47"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1.47,
+        "raw_price": "$1.47"
       }
     ]
   },
@@ -36213,10 +36298,10 @@ const priceTrackerData = [
     "url": "https://www.kwiktrip.com/locator/store?id=1056",
     "name": "KWIK STAR #1056",
     "domain": "kwiktrip.com",
-    "current_price": "2.599",
+    "current_price": "2.579",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -38612,6 +38697,11 @@ const priceTrackerData = [
         "date": "2026-12-19",
         "price": 2.599,
         "raw_price": "2.599"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 2.579,
+        "raw_price": "2.579"
       }
     ]
   },
@@ -38621,8 +38711,8 @@ const priceTrackerData = [
     "domain": "menards.com",
     "current_price": "$4.25",
     "status": "failed",
-    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55589381aeaa <unknown>\n#1 0x55589305eb15 <unknown>\n#2 0x55589304e75d <unknown>\n#3 0x55589304e4ce <unknown>\n#4 0x55589304ca6b <unknown>\n#5 0x55589304cfef <unknown>\n#6 0x5558930588c6 <unknown>\n#7 0x555893069b30 <unknown>\n#8 0x55589304d927 <unknown>\n#9 0x55589304d648 <unknown>\n#10 0x5558930699fd <unknown>\n#11 0x5558930dc23e <unknown>\n#12 0x555893097ec7 <unknown>\n#13 0x5558930971df <unknown>\n#14 0x555893097cb1 <unknown>\n#15 0x5558937d547c <unknown>\n#16 0x5558937dd5fb <unknown>\n#17 0x5558937c6968 <unknown>\n#18 0x5558937de22e <unknown>\n#19 0x5558937ae8e9 <unknown>\n#20 0x555893805758 <unknown>\n#21 0x5558938058f9 <unknown>\n#22 0x55589381953e <unknown>\n#23 0x7f68894abf2b <unknown>\n#24 0x7f688953f65c <unknown>\n",
-    "last_updated": "2026-12-19 14:01",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55e0581a5eaa <unknown>\n#1 0x55e0579e9b15 <unknown>\n#2 0x55e0579d975d <unknown>\n#3 0x55e0579d94ce <unknown>\n#4 0x55e0579d7a6b <unknown>\n#5 0x55e0579d7fef <unknown>\n#6 0x55e0579e38c6 <unknown>\n#7 0x55e0579f4b30 <unknown>\n#8 0x55e0579d8927 <unknown>\n#9 0x55e0579d8648 <unknown>\n#10 0x55e0579f49fd <unknown>\n#11 0x55e057a6723e <unknown>\n#12 0x55e057a22ec7 <unknown>\n#13 0x55e057a221df <unknown>\n#14 0x55e057a22cb1 <unknown>\n#15 0x55e05816047c <unknown>\n#16 0x55e0581685fb <unknown>\n#17 0x55e058151968 <unknown>\n#18 0x55e05816922e <unknown>\n#19 0x55e0581398e9 <unknown>\n#20 0x55e058190758 <unknown>\n#21 0x55e0581908f9 <unknown>\n#22 0x55e0581a453e <unknown>\n#23 0x7fef1c8abf2b <unknown>\n#24 0x7fef1c93f65c <unknown>\n",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
@@ -40283,7 +40373,7 @@ const priceTrackerData = [
     "current_price": "Error: Anomaly",
     "status": "anomaly",
     "error_message": "Price increased massively from $540.00 to $42025.00. Likely scraping error.",
-    "last_updated": "2026-12-19 14:01",
+    "last_updated": "2026-12-20 14:14",
     "history": [
       {
         "date": "2025-02-12",
