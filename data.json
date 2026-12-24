@@ -6,7 +6,7 @@
     "current_price": "$37,200*",
     "status": "xpath_error",
     "error_message": "Price XPath could not be resolved or recovered.",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -2472,7 +2472,7 @@
     "current_price": "798",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -3138,7 +3138,7 @@
     "current_price": "748",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -3589,7 +3589,7 @@
     "current_price": "$4.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -5573,6 +5573,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 4.99,
+        "raw_price": "$4.99"
+      },
+      {
+        "date": "2026-12-24",
         "price": 4.99,
         "raw_price": "$4.99"
       }
@@ -5585,7 +5590,7 @@
     "current_price": "$4.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -7574,6 +7579,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 4.99,
+        "raw_price": "$4.99"
+      },
+      {
+        "date": "2026-12-24",
         "price": 4.99,
         "raw_price": "$4.99"
       }
@@ -7586,7 +7596,7 @@
     "current_price": "$7.49",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -9575,6 +9585,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 7.49,
+        "raw_price": "$7.49"
+      },
+      {
+        "date": "2026-12-24",
         "price": 7.49,
         "raw_price": "$7.49"
       }
@@ -9587,7 +9602,7 @@
     "current_price": "$5.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -11571,6 +11586,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 5.97,
+        "raw_price": "$5.97"
+      },
+      {
+        "date": "2026-12-24",
         "price": 5.97,
         "raw_price": "$5.97"
       }
@@ -11583,7 +11603,7 @@
     "current_price": "$1.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -13572,6 +13592,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 1.97,
+        "raw_price": "$1.97"
+      },
+      {
+        "date": "2026-12-24",
         "price": 1.97,
         "raw_price": "$1.97"
       }
@@ -13584,7 +13609,7 @@
     "current_price": "$2.78",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -15573,6 +15598,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 2.78,
+        "raw_price": "$2.78"
+      },
+      {
+        "date": "2026-12-24",
         "price": 2.78,
         "raw_price": "$2.78"
       }
@@ -15585,7 +15615,7 @@
     "current_price": "$2.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -17574,6 +17604,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 2.97,
+        "raw_price": "$2.97"
+      },
+      {
+        "date": "2026-12-24",
         "price": 2.97,
         "raw_price": "$2.97"
       }
@@ -17586,7 +17621,7 @@
     "current_price": "$3.18",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -19570,6 +19605,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 3.18,
+        "raw_price": "$3.18"
+      },
+      {
+        "date": "2026-12-24",
         "price": 3.18,
         "raw_price": "$3.18"
       }
@@ -19582,7 +19622,7 @@
     "current_price": "$8.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -21566,6 +21606,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 8.99,
+        "raw_price": "$8.99"
+      },
+      {
+        "date": "2026-12-24",
         "price": 8.99,
         "raw_price": "$8.99"
       }
@@ -21578,7 +21623,7 @@
     "current_price": "$4.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -23532,6 +23577,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 4.97,
+        "raw_price": "$4.97"
+      },
+      {
+        "date": "2026-12-24",
         "price": 4.97,
         "raw_price": "$4.97"
       }
@@ -23544,7 +23594,7 @@
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -25528,6 +25578,11 @@
       },
       {
         "date": "2026-12-23",
+        "price": 3.99,
+        "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-24",
         "price": 3.99,
         "raw_price": "$3.99"
       }
@@ -25540,7 +25595,7 @@
     "current_price": "$14.96",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-08-26",
@@ -26781,6 +26836,11 @@
         "date": "2026-12-23",
         "price": 14.96,
         "raw_price": "$14.96"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 14.96,
+        "raw_price": "$14.96"
       }
     ]
   },
@@ -26791,7 +26851,7 @@
     "current_price": "$3.98",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -28667,6 +28727,11 @@
         "date": "2026-12-23",
         "price": 3.98,
         "raw_price": "$3.98"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 3.98,
+        "raw_price": "$3.98"
       }
     ]
   },
@@ -28677,7 +28742,7 @@
     "current_price": "$0.50",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -30548,6 +30613,11 @@
         "date": "2026-12-23",
         "price": 0.5,
         "raw_price": "$0.50"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 0.5,
+        "raw_price": "$0.50"
       }
     ]
   },
@@ -30558,7 +30628,7 @@
     "current_price": "$1.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -32549,6 +32619,11 @@
         "date": "2026-12-23",
         "price": 1.99,
         "raw_price": "$1.99"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 1.99,
+        "raw_price": "$1.99"
       }
     ]
   },
@@ -32559,7 +32634,7 @@
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -34545,6 +34620,11 @@
         "date": "2026-12-23",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -34555,7 +34635,7 @@
     "current_price": "$1.47",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -36546,6 +36626,11 @@
         "date": "2026-12-23",
         "price": 1.47,
         "raw_price": "$1.47"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 1.47,
+        "raw_price": "$1.47"
       }
     ]
   },
@@ -36553,10 +36638,10 @@
     "url": "https://www.kwiktrip.com/locator/store?id=1056",
     "name": "KWIK STAR #1056",
     "domain": "kwiktrip.com",
-    "current_price": "2.519",
+    "current_price": "2.499",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -38972,6 +39057,11 @@
         "date": "2026-12-23",
         "price": 2.519,
         "raw_price": "2.519"
+      },
+      {
+        "date": "2026-12-24",
+        "price": 2.499,
+        "raw_price": "2.499"
       }
     ]
   },
@@ -38981,8 +39071,8 @@
     "domain": "menards.com",
     "current_price": "$4.25",
     "status": "failed",
-    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55dfc24c6eaa <unknown>\n#1 0x55dfc1d0ab15 <unknown>\n#2 0x55dfc1cfa75d <unknown>\n#3 0x55dfc1cfa4ce <unknown>\n#4 0x55dfc1cf8a6b <unknown>\n#5 0x55dfc1cf8fef <unknown>\n#6 0x55dfc1d048c6 <unknown>\n#7 0x55dfc1d15b30 <unknown>\n#8 0x55dfc1cf9927 <unknown>\n#9 0x55dfc1cf9648 <unknown>\n#10 0x55dfc1d159fd <unknown>\n#11 0x55dfc1d8823e <unknown>\n#12 0x55dfc1d43ec7 <unknown>\n#13 0x55dfc1d431df <unknown>\n#14 0x55dfc1d43cb1 <unknown>\n#15 0x55dfc248147c <unknown>\n#16 0x55dfc24895fb <unknown>\n#17 0x55dfc2472968 <unknown>\n#18 0x55dfc248a22e <unknown>\n#19 0x55dfc245a8e9 <unknown>\n#20 0x55dfc24b1758 <unknown>\n#21 0x55dfc24b18f9 <unknown>\n#22 0x55dfc24c553e <unknown>\n#23 0x7f3e9faabf2b <unknown>\n#24 0x7f3e9fb3f65c <unknown>\n",
-    "last_updated": "2026-12-23 15:40",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x5580c798beaa <unknown>\n#1 0x5580c71cfb15 <unknown>\n#2 0x5580c71bf75d <unknown>\n#3 0x5580c71bf4ce <unknown>\n#4 0x5580c71bda6b <unknown>\n#5 0x5580c71bdfef <unknown>\n#6 0x5580c71c98c6 <unknown>\n#7 0x5580c71dab30 <unknown>\n#8 0x5580c71be927 <unknown>\n#9 0x5580c71be648 <unknown>\n#10 0x5580c71da9fd <unknown>\n#11 0x5580c724d23e <unknown>\n#12 0x5580c7208ec7 <unknown>\n#13 0x5580c72081df <unknown>\n#14 0x5580c7208cb1 <unknown>\n#15 0x5580c794647c <unknown>\n#16 0x5580c794e5fb <unknown>\n#17 0x5580c7937968 <unknown>\n#18 0x5580c794f22e <unknown>\n#19 0x5580c791f8e9 <unknown>\n#20 0x5580c7976758 <unknown>\n#21 0x5580c79768f9 <unknown>\n#22 0x5580c798a53e <unknown>\n#23 0x7fbad26abf2b <unknown>\n#24 0x7fbad273f65c <unknown>\n",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
@@ -40643,7 +40733,7 @@
     "current_price": "Error: Anomaly",
     "status": "anomaly",
     "error_message": "Price increased massively from $540.00 to $42025.00. Likely scraping error.",
-    "last_updated": "2026-12-23 15:40",
+    "last_updated": "2026-12-24 15:34",
     "history": [
       {
         "date": "2025-02-12",
