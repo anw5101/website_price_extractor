@@ -6,7 +6,7 @@
     "current_price": "$37,200*",
     "status": "xpath_error",
     "error_message": "Price XPath could not be resolved or recovered.",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -2472,7 +2472,7 @@
     "current_price": "798",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -3138,7 +3138,7 @@
     "current_price": "748",
     "status": "blocked",
     "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -3589,7 +3589,7 @@
     "current_price": "$5.32",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -5593,6 +5593,11 @@
       },
       {
         "date": "2026-12-27",
+        "price": 5.32,
+        "raw_price": "$5.32"
+      },
+      {
+        "date": "2026-12-28",
         "price": 5.32,
         "raw_price": "$5.32"
       }
@@ -5605,7 +5610,7 @@
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -7614,6 +7619,11 @@
       },
       {
         "date": "2026-12-27",
+        "price": 3.99,
+        "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-28",
         "price": 3.99,
         "raw_price": "$3.99"
       }
@@ -7623,10 +7633,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/22365/HyVee-Select-100-Pure-Maple-Syrup",
     "name": "Hy-Vee Select 100% Pure Maple Syrup",
     "domain": "hy-vee.com",
-    "current_price": "$7.49",
+    "current_price": "$6.88",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -9637,6 +9647,11 @@
         "date": "2026-12-27",
         "price": 7.49,
         "raw_price": "$7.49"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 6.88,
+        "raw_price": "$6.88"
       }
     ]
   },
@@ -9647,7 +9662,7 @@
     "current_price": "$5.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -11651,6 +11666,11 @@
       },
       {
         "date": "2026-12-27",
+        "price": 5.97,
+        "raw_price": "$5.97"
+      },
+      {
+        "date": "2026-12-28",
         "price": 5.97,
         "raw_price": "$5.97"
       }
@@ -11660,10 +11680,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/2849570/Thats-Smart-Large-Shell-Eggs",
     "name": "That's Smart! Large Shell Eggs",
     "domain": "hy-vee.com",
-    "current_price": "$1.97",
+    "current_price": "$1.96",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -13674,6 +13694,11 @@
         "date": "2026-12-27",
         "price": 1.97,
         "raw_price": "$1.97"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 1.96,
+        "raw_price": "$1.96"
       }
     ]
   },
@@ -13681,10 +13706,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/2869496/Thats-Smart-Fat-Free-Skim-Milk",
     "name": "That's Smart! Fat Free Skim Milk",
     "domain": "hy-vee.com",
-    "current_price": "$2.78",
+    "current_price": "$2.75",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -15695,6 +15720,11 @@
         "date": "2026-12-27",
         "price": 2.78,
         "raw_price": "$2.78"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 2.75,
+        "raw_price": "$2.75"
       }
     ]
   },
@@ -15702,10 +15732,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/2886456/Thats-Smart-Mayonnaise",
     "name": "That's Smart! Mayonnaise",
     "domain": "hy-vee.com",
-    "current_price": "$2.97",
+    "current_price": "$3.37",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -17716,6 +17746,11 @@
         "date": "2026-12-27",
         "price": 2.97,
         "raw_price": "$2.97"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 3.37,
+        "raw_price": "$3.37"
       }
     ]
   },
@@ -17726,7 +17761,7 @@
     "current_price": "$3.18",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -19732,6 +19767,11 @@
         "date": "2026-12-27",
         "price": 3.18,
         "raw_price": "$3.18"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 3.18,
+        "raw_price": "$3.18"
       }
     ]
   },
@@ -19739,10 +19779,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/31823/Certified-Ground-Round-90-Lean-10-Fat",
     "name": "Certified Ground Round 90% Lean 10% Fat",
     "domain": "hy-vee.com",
-    "current_price": "$8.99",
+    "current_price": "$7.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -21748,6 +21788,11 @@
         "date": "2026-12-27",
         "price": 8.99,
         "raw_price": "$8.99"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 7.99,
+        "raw_price": "$7.99"
       }
     ]
   },
@@ -21758,7 +21803,7 @@
     "current_price": "$4.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -23732,6 +23777,11 @@
       },
       {
         "date": "2026-12-27",
+        "price": 4.97,
+        "raw_price": "$4.97"
+      },
+      {
+        "date": "2026-12-28",
         "price": 4.97,
         "raw_price": "$4.97"
       }
@@ -23741,10 +23791,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/3512698/Sara-Lee-Artesano-Brioche-Buns-8-count",
     "name": "Sara Lee Artesano Brioche Buns, 8 count, 16 oz, Bag",
     "domain": "hy-vee.com",
-    "current_price": "$3.99",
+    "current_price": "$4.49",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -25750,6 +25800,11 @@
         "date": "2026-12-27",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 4.49,
+        "raw_price": "$4.49"
       }
     ]
   },
@@ -25757,10 +25812,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/3594226/Folgers-Coffee-Classic-Roast-Ground-Medium",
     "name": "Folgers Coffee, Classic Roast Ground, Medium",
     "domain": "hy-vee.com",
-    "current_price": "$14.96",
+    "current_price": "$14.86",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-08-26",
@@ -27021,6 +27076,11 @@
         "date": "2026-12-27",
         "price": 14.96,
         "raw_price": "$14.96"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 14.86,
+        "raw_price": "$14.86"
       }
     ]
   },
@@ -27028,10 +27088,10 @@
     "url": "https://www.hy-vee.com/aisles-online/p/371584/Wonderful-Halos-Mandarin-Oranges",
     "name": "Wonderful Halos Mandarin Oranges",
     "domain": "hy-vee.com",
-    "current_price": "$6.99",
+    "current_price": "$5.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -28927,6 +28987,11 @@
         "date": "2026-12-27",
         "price": 6.99,
         "raw_price": "$6.99"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 5.99,
+        "raw_price": "$5.99"
       }
     ]
   },
@@ -28937,7 +29002,7 @@
     "current_price": "$0.50",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -30826,6 +30891,11 @@
       },
       {
         "date": "2026-12-27",
+        "price": 0.5,
+        "raw_price": "$0.50"
+      },
+      {
+        "date": "2026-12-28",
         "price": 0.5,
         "raw_price": "$0.50"
       }
@@ -30838,7 +30908,7 @@
     "current_price": "$1.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -32849,6 +32919,11 @@
         "date": "2026-12-27",
         "price": 1.99,
         "raw_price": "$1.99"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 1.99,
+        "raw_price": "$1.99"
       }
     ]
   },
@@ -32859,7 +32934,7 @@
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -34865,6 +34940,11 @@
         "date": "2026-12-27",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -34875,7 +34955,7 @@
     "current_price": "$1.47",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -36886,6 +36966,11 @@
         "date": "2026-12-27",
         "price": 1.47,
         "raw_price": "$1.47"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 1.47,
+        "raw_price": "$1.47"
       }
     ]
   },
@@ -36896,7 +36981,7 @@
     "current_price": "2.479",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -39332,6 +39417,11 @@
         "date": "2026-12-27",
         "price": 2.479,
         "raw_price": "2.479"
+      },
+      {
+        "date": "2026-12-28",
+        "price": 2.479,
+        "raw_price": "2.479"
       }
     ]
   },
@@ -39341,8 +39431,8 @@
     "domain": "menards.com",
     "current_price": "$4.25",
     "status": "failed",
-    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55704b5f6eaa <unknown>\n#1 0x55704ae3ab15 <unknown>\n#2 0x55704ae2a75d <unknown>\n#3 0x55704ae2a4ce <unknown>\n#4 0x55704ae28a6b <unknown>\n#5 0x55704ae28fef <unknown>\n#6 0x55704ae348c6 <unknown>\n#7 0x55704ae45b30 <unknown>\n#8 0x55704ae29927 <unknown>\n#9 0x55704ae29648 <unknown>\n#10 0x55704ae459fd <unknown>\n#11 0x55704aeb823e <unknown>\n#12 0x55704ae73ec7 <unknown>\n#13 0x55704ae731df <unknown>\n#14 0x55704ae73cb1 <unknown>\n#15 0x55704b5b147c <unknown>\n#16 0x55704b5b95fb <unknown>\n#17 0x55704b5a2968 <unknown>\n#18 0x55704b5ba22e <unknown>\n#19 0x55704b58a8e9 <unknown>\n#20 0x55704b5e1758 <unknown>\n#21 0x55704b5e18f9 <unknown>\n#22 0x55704b5f553e <unknown>\n#23 0x7fcda80abf2b <unknown>\n#24 0x7fcda813f65c <unknown>\n",
-    "last_updated": "2026-12-27 15:13",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55fc9ab4aeaa <unknown>\n#1 0x55fc9a38eb15 <unknown>\n#2 0x55fc9a37e75d <unknown>\n#3 0x55fc9a37e4ce <unknown>\n#4 0x55fc9a37ca6b <unknown>\n#5 0x55fc9a37cfef <unknown>\n#6 0x55fc9a3888c6 <unknown>\n#7 0x55fc9a399b30 <unknown>\n#8 0x55fc9a37d927 <unknown>\n#9 0x55fc9a37d648 <unknown>\n#10 0x55fc9a3999fd <unknown>\n#11 0x55fc9a40c23e <unknown>\n#12 0x55fc9a3c7ec7 <unknown>\n#13 0x55fc9a3c71df <unknown>\n#14 0x55fc9a3c7cb1 <unknown>\n#15 0x55fc9ab0547c <unknown>\n#16 0x55fc9ab0d5fb <unknown>\n#17 0x55fc9aaf6968 <unknown>\n#18 0x55fc9ab0e22e <unknown>\n#19 0x55fc9aade8e9 <unknown>\n#20 0x55fc9ab35758 <unknown>\n#21 0x55fc9ab358f9 <unknown>\n#22 0x55fc9ab4953e <unknown>\n#23 0x7ff12d2abf2b <unknown>\n#24 0x7ff12d33f65c <unknown>\n",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
@@ -41003,7 +41093,7 @@
     "current_price": "Error: Anomaly",
     "status": "anomaly",
     "error_message": "Price increased massively from $540.00 to $42025.00. Likely scraping error.",
-    "last_updated": "2026-12-27 15:13",
+    "last_updated": "2026-12-28 18:41",
     "history": [
       {
         "date": "2025-02-12",
