@@ -4,9 +4,9 @@ const priceTrackerData = [
     "name": "NEXT-GENERATION 2027",
     "domain": "chevrolet.com",
     "current_price": "$37,200*",
-    "status": "xpath_error",
-    "error_message": "Price XPath could not be resolved or recovered.",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -2470,9 +2470,9 @@ const priceTrackerData = [
     "name": "5.5 cu.ft. Extra-Large Capacity Smart Top Load Washer with Super Speed in White",
     "domain": "homedepot.com",
     "current_price": "798",
-    "status": "blocked",
-    "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -3136,9 +3136,9 @@ const priceTrackerData = [
     "name": "7.4 cu. ft. Vented Smart Electric Dryer with Steam Sanitize Plus in White",
     "domain": "homedepot.com",
     "current_price": "748",
-    "status": "blocked",
-    "error_message": "Headless browser was blocked by anti-bot page (e.g., Cloudflare check).",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -3589,7 +3589,7 @@ const priceTrackerData = [
     "current_price": "$5.32",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -5605,6 +5605,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 5.32,
         "raw_price": "$5.32"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 5.32,
+        "raw_price": "$5.32"
       }
     ]
   },
@@ -5615,7 +5620,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -7636,6 +7641,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -7644,9 +7654,9 @@ const priceTrackerData = [
     "name": "Hy-Vee Select 100% Pure Maple Syrup",
     "domain": "hy-vee.com",
     "current_price": "$6.88",
-    "status": "active",
-    "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -9677,7 +9687,7 @@ const priceTrackerData = [
     "current_price": "$5.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -11693,6 +11703,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 5.97,
         "raw_price": "$5.97"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 5.97,
+        "raw_price": "$5.97"
       }
     ]
   },
@@ -11701,9 +11716,9 @@ const priceTrackerData = [
     "name": "That's Smart! Large Shell Eggs",
     "domain": "hy-vee.com",
     "current_price": "$1.97",
-    "status": "active",
-    "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -13734,7 +13749,7 @@ const priceTrackerData = [
     "current_price": "$2.78",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -15753,6 +15768,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-29",
+        "price": 2.78,
+        "raw_price": "$2.78"
+      },
+      {
+        "date": "2026-12-30",
         "price": 2.78,
         "raw_price": "$2.78"
       }
@@ -15765,7 +15785,7 @@ const priceTrackerData = [
     "current_price": "$2.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -17784,6 +17804,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-29",
+        "price": 2.97,
+        "raw_price": "$2.97"
+      },
+      {
+        "date": "2026-12-30",
         "price": 2.97,
         "raw_price": "$2.97"
       }
@@ -17796,7 +17821,7 @@ const priceTrackerData = [
     "current_price": "$3.18",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -19810,6 +19835,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-29",
+        "price": 3.18,
+        "raw_price": "$3.18"
+      },
+      {
+        "date": "2026-12-30",
         "price": 3.18,
         "raw_price": "$3.18"
       }
@@ -19822,7 +19852,7 @@ const priceTrackerData = [
     "current_price": "$8.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -21836,6 +21866,11 @@ const priceTrackerData = [
       },
       {
         "date": "2026-12-29",
+        "price": 8.99,
+        "raw_price": "$8.99"
+      },
+      {
+        "date": "2026-12-30",
         "price": 8.99,
         "raw_price": "$8.99"
       }
@@ -21848,7 +21883,7 @@ const priceTrackerData = [
     "current_price": "$4.97",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -23834,6 +23869,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 4.97,
         "raw_price": "$4.97"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 4.97,
+        "raw_price": "$4.97"
       }
     ]
   },
@@ -23844,7 +23884,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -25860,6 +25900,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -25868,9 +25913,9 @@ const priceTrackerData = [
     "name": "Folgers Coffee, Classic Roast Ground, Medium",
     "domain": "hy-vee.com",
     "current_price": "$14.96",
-    "status": "active",
-    "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-08-26",
@@ -27151,7 +27196,7 @@ const priceTrackerData = [
     "current_price": "$6.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -29057,6 +29102,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 6.99,
         "raw_price": "$6.99"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 6.99,
+        "raw_price": "$6.99"
       }
     ]
   },
@@ -29067,7 +29117,7 @@ const priceTrackerData = [
     "current_price": "$0.50",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -30968,6 +31018,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 0.5,
         "raw_price": "$0.50"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 0.5,
+        "raw_price": "$0.50"
       }
     ]
   },
@@ -30978,7 +31033,7 @@ const priceTrackerData = [
     "current_price": "$1.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -32999,6 +33054,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 1.99,
         "raw_price": "$1.99"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 1.99,
+        "raw_price": "$1.99"
       }
     ]
   },
@@ -33009,7 +33069,7 @@ const priceTrackerData = [
     "current_price": "$3.99",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -35025,6 +35085,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 3.99,
         "raw_price": "$3.99"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 3.99,
+        "raw_price": "$3.99"
       }
     ]
   },
@@ -35035,7 +35100,7 @@ const priceTrackerData = [
     "current_price": "$1.47",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -37056,6 +37121,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 1.47,
         "raw_price": "$1.47"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 1.47,
+        "raw_price": "$1.47"
       }
     ]
   },
@@ -37066,7 +37136,7 @@ const priceTrackerData = [
     "current_price": "2.479",
     "status": "active",
     "error_message": "",
-    "last_updated": "2026-12-29 16:23",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -39512,6 +39582,11 @@ const priceTrackerData = [
         "date": "2026-12-29",
         "price": 2.479,
         "raw_price": "2.479"
+      },
+      {
+        "date": "2026-12-30",
+        "price": 2.479,
+        "raw_price": "2.479"
       }
     ]
   },
@@ -39521,8 +39596,8 @@ const priceTrackerData = [
     "domain": "menards.com",
     "current_price": "$4.25",
     "status": "failed",
-    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x5580efdefeaa <unknown>\n#1 0x5580ef633b15 <unknown>\n#2 0x5580ef62375d <unknown>\n#3 0x5580ef6234ce <unknown>\n#4 0x5580ef621a6b <unknown>\n#5 0x5580ef621fef <unknown>\n#6 0x5580ef62d8c6 <unknown>\n#7 0x5580ef63eb30 <unknown>\n#8 0x5580ef622927 <unknown>\n#9 0x5580ef622648 <unknown>\n#10 0x5580ef63e9fd <unknown>\n#11 0x5580ef6b123e <unknown>\n#12 0x5580ef66cec7 <unknown>\n#13 0x5580ef66c1df <unknown>\n#14 0x5580ef66ccb1 <unknown>\n#15 0x5580efdaa47c <unknown>\n#16 0x5580efdb25fb <unknown>\n#17 0x5580efd9b968 <unknown>\n#18 0x5580efdb322e <unknown>\n#19 0x5580efd838e9 <unknown>\n#20 0x5580efdda758 <unknown>\n#21 0x5580efdda8f9 <unknown>\n#22 0x5580efdee53e <unknown>\n#23 0x7f60820abf2b <unknown>\n#24 0x7f608213f65c <unknown>\n",
-    "last_updated": "2026-12-29 16:23",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
@@ -41181,9 +41256,9 @@ const priceTrackerData = [
     "name": "2026 Ram 1500",
     "domain": "ramtrucks.com",
     "current_price": "Error: Anomaly",
-    "status": "anomaly",
-    "error_message": "Price increased massively from $540.00 to $42025.00. Likely scraping error.",
-    "last_updated": "2026-12-29 16:23",
+    "status": "failed",
+    "error_message": "Browser execution failed: Message: timeout: Timed out receiving message from renderer: 25.000\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x556098ba8eaa <unknown>\n#1 0x5560983ecb15 <unknown>\n#2 0x5560983dc75d <unknown>\n#3 0x5560983dc4ce <unknown>\n#4 0x5560983daa6b <unknown>\n#5 0x5560983dafef <unknown>\n#6 0x5560983e68c6 <unknown>\n#7 0x5560983f7b30 <unknown>\n#8 0x5560983db927 <unknown>\n#9 0x5560983db648 <unknown>\n#10 0x5560983f79fd <unknown>\n#11 0x55609846a23e <unknown>\n#12 0x556098425ec7 <unknown>\n#13 0x5560984251df <unknown>\n#14 0x556098425cb1 <unknown>\n#15 0x556098b6347c <unknown>\n#16 0x556098b6b5fb <unknown>\n#17 0x556098b54968 <unknown>\n#18 0x556098b6c22e <unknown>\n#19 0x556098b3c8e9 <unknown>\n#20 0x556098b93758 <unknown>\n#21 0x556098b938f9 <unknown>\n#22 0x556098ba753e <unknown>\n#23 0x7f3fb1cabf2b <unknown>\n#24 0x7f3fb1d3f65c <unknown>\n",
+    "last_updated": "2026-12-30 16:04",
     "history": [
       {
         "date": "2025-02-12",
